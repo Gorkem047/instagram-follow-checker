@@ -1,0 +1,29 @@
+# Real Instagram exports contain private account data.
+instagram_export/
+outputs/
+
+# Common Instagram export folders/files if a full export is copied here.
+connections/
+followers_and_following/
+personal_information/
+your_instagram_activity/
+messages/
+media/
+ads_information/
+apps_and_websites_off_of_instagram/
+logged_information/
+security_and_login_information/
+*.zip
+*.html
+*.json
+*.csv
+*.txt
+
+# Python/runtime noise.
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db
